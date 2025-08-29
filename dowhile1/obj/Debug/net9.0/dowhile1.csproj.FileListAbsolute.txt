@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\jorgeadan\dowhile1\bin\Debug\net9.0\dowhile1.exe
+C:\Users\labc112\Documents\jorgeadan\dowhile1\bin\Debug\net9.0\dowhile1.deps.json
+C:\Users\labc112\Documents\jorgeadan\dowhile1\bin\Debug\net9.0\dowhile1.runtimeconfig.json
+C:\Users\labc112\Documents\jorgeadan\dowhile1\bin\Debug\net9.0\dowhile1.dll
+C:\Users\labc112\Documents\jorgeadan\dowhile1\bin\Debug\net9.0\dowhile1.pdb
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.AssemblyInfo.cs
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.sourcelink.json
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.dll
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\refint\dowhile1.dll
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.pdb
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\dowhile1.genruntimeconfig.cache
+C:\Users\labc112\Documents\jorgeadan\dowhile1\obj\Debug\net9.0\ref\dowhile1.dll

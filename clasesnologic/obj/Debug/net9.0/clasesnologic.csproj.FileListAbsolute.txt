@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.AssemblyInfo.cs
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.sourcelink.json
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\bin\Debug\net9.0\clasesnologic.exe
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\bin\Debug\net9.0\clasesnologic.deps.json
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\bin\Debug\net9.0\clasesnologic.runtimeconfig.json
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\bin\Debug\net9.0\clasesnologic.dll
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\bin\Debug\net9.0\clasesnologic.pdb
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.dll
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\refint\clasesnologic.dll
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.pdb
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\clasesnologic.genruntimeconfig.cache
+C:\Users\labc112\Documents\jorgeadan\clasesnologic\obj\Debug\net9.0\ref\clasesnologic.dll

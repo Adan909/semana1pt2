@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.AssemblyInfo.cs
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.sourcelink.json
+C:\Users\labc112\Documents\jorgeadan\while1\bin\Debug\net9.0\while1.exe
+C:\Users\labc112\Documents\jorgeadan\while1\bin\Debug\net9.0\while1.deps.json
+C:\Users\labc112\Documents\jorgeadan\while1\bin\Debug\net9.0\while1.runtimeconfig.json
+C:\Users\labc112\Documents\jorgeadan\while1\bin\Debug\net9.0\while1.dll
+C:\Users\labc112\Documents\jorgeadan\while1\bin\Debug\net9.0\while1.pdb
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.dll
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\refint\while1.dll
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.pdb
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\while1.genruntimeconfig.cache
+C:\Users\labc112\Documents\jorgeadan\while1\obj\Debug\net9.0\ref\while1.dll
