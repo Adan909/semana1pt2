@@ -1,0 +1,14 @@
+C:\Users\labc112\Documents\jorgeadan\switch\bin\Debug\net9.0\switch.exe
+C:\Users\labc112\Documents\jorgeadan\switch\bin\Debug\net9.0\switch.deps.json
+C:\Users\labc112\Documents\jorgeadan\switch\bin\Debug\net9.0\switch.runtimeconfig.json
+C:\Users\labc112\Documents\jorgeadan\switch\bin\Debug\net9.0\switch.dll
+C:\Users\labc112\Documents\jorgeadan\switch\bin\Debug\net9.0\switch.pdb
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.AssemblyInfo.cs
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.dll
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\refint\switch.dll
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.pdb
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\switch.genruntimeconfig.cache
+C:\Users\labc112\Documents\jorgeadan\switch\obj\Debug\net9.0\ref\switch.dll
